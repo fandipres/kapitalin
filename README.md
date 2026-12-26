@@ -1,8 +1,8 @@
-# 🚀 Kapitalin: Automatic Capitalization
+# Kapitalin
 
 Kapitalin is a web-based tool that automatically checks and corrects capitalization in Indonesian text, based on the rules of the Indonesian Spelling System (EYD), 5th Edition. It's built to help writers, students, and anyone who wants to make sure their writing follows proper capitalization rules without manually checking every line. Simply paste your text, and Kapitalin will highlight and fix capitalization errors automatically.
 
-## ✨ Key Features
+## Features
 
 * **Rule-Based Correction:** Automatically capitalizes text based on selectable Indonesian grammar rules (EYD).
 * **Custom Dictionary:** Allows users to add their own custom words or phrases to be capitalized.
@@ -11,16 +11,15 @@ Kapitalin is a web-based tool that automatically checks and corrects capitalizat
 * **Data Dictionary:** Includes a searchable page to view all the built-in words used for capitalization.
 * **Responsive Design:** Clean and accessible user interface on both desktop and mobile devices.
 
-## 💻 Application Preview
+## Preview
 
 ![Home Page](./previews/home-page.png)
 *Home page.*
+
 ![Dictionary Page](./previews/dictionary-page.png)
 *Dictionary page.*
 
-## 🛠️ Tech Stack
-
-The main technologies used in this project include:
+## Tech Stack
 
 * **Frontend:**
     * HTML5
@@ -29,7 +28,7 @@ The main technologies used in this project include:
 
 *This is a client-side only application and does not require a backend or database.*
 
-## ⚙️ Installation & Setup
+## Getting Started
 
 Follow these steps to get the project running on your local machine:
 
@@ -52,11 +51,13 @@ Follow these steps to get the project running on your local machine:
 
 3.  The application should now be running in your browser.
 
-## 🔗 Links
+## Links
 
-* **Live Demo:** [fandipres.github.io/kapitalin](https://fandipres.github.io/kapitalin)
+* **Website:** [kapitalin.fandipres.my.id](https://kapitalin.fandipres.my.id)
 * **Repository:** [github.com/fandipres/kapitalin](https://github.com/fandipres/kapitalin)
 
-## 📄 License
+## License
 
 This project is licensed under the [MIT License](https://opensource.org/licenses/MIT).
+
+Part of [Presly Studio](https://www.fandipres.my.id).
